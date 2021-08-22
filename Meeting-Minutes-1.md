@@ -1,6 +1,6 @@
 **Date/Location:** 21-Aug-2021, Zoom
 
-**Attendees:** Mayesha Bintha Mizan (MM), Afifa Ibnat (AI), MD. Faiyaz Shahriar (FS), Mohd. Sayyedul Quddus Bappy (SB), Mahdi Hasan Labib (ML), Kazi Shariar (KS)
+**Attendees:** Mayesha Bintha Mizan (MM), Afifa Ibnat (AI), MD. Faiyaz Shahriar (FS), Mohd. Sayyedul Quddus Bappy (SB), Mahdi Hasan Labib (ML), Kazi Shariar Ifty (SI)
 
 **Start Time:** [exact!]
 

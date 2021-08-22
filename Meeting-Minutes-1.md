@@ -2,9 +2,9 @@
 
 **Attendees:** Mayesha Bintha Mizan (MM), Afifa Ibnat (AI), MD. Faiyaz Shahriar (FS), Mohd. Sayyedul Quddus Bappy (SB), Mahdi Hasan Labib (ML), Kazi Shariar Ifty (SI)
 
-**Start Time:** [exact!]
+**Start Time:** 11.00pm
 
-**End Time:** [exact!]
+**End Time:** 11.50pm
 
 Decisions
 =========
@@ -18,7 +18,7 @@ Actions
 
 |Action | Allocated team member(s) | deadline |
 |--------|------|------|
-| Research Coding Standards | | |
-| Research Documentation Tools | |  | 
+| Research Coding Standards |MM,FS,SB| 27-Aug-2021|
+| Research Documentation Tools |AI,ML,SI|27-Aug-2021| 
 
 ***

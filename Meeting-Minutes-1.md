@@ -18,7 +18,7 @@ Actions
 
 |Action | Allocated team member(s) | deadline |
 |--------|------|------|
-| Research Coding Standards |MM,FS,SB| 27-Aug-2021|
-| Research Documentation Tools |AI,ML,SI|27-Aug-2021| 
+| Research Coding Standards | MM,FS,SB | 27-Aug-2021|
+| Research Documentation Tools | AI,ML,SI |27-Aug-2021| 
 
 ***

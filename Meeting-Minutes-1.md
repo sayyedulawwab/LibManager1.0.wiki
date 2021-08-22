@@ -19,6 +19,6 @@ Actions
 |Action | Allocated team member(s) | deadline |
 |--------|------|------|
 | Research Coding Standards | | |
-| Documentation Tool | |  | 
+| Research Documentation Tools | |  | 
 
 ***

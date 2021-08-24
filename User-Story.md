@@ -1,5 +1,5 @@
-**As a user**    
-1.**I want to** sign up in this library    
+1.**As a user**      
+**I want to** sign up in this library    
 **so that,** I can be a member of this library.
 
 **Confirmation**
@@ -11,7 +11,7 @@
 **Confirmation**
 
 3.**As a user**
-**I want to** read books   
+**I want to** read books     
 **so that,** i can enrich my knowledge.
 
 **Confirmation**
@@ -22,9 +22,9 @@
 
 **Confirmation**
 
-5.**As a librarian,**
+5.**As a librarian,**   
 **I want to** update books   
-**so that,** book info can be changed.
+**so that,** book info can be changed. 
 
 **Confirmation**
 
@@ -40,7 +40,7 @@
 
 **Confirmation**
 
-8**.As a librarian,**    
+8.**As a librarian,**    
 **I want to** delete books  
 **so that,** stock out books will be deleted.   
 
@@ -52,7 +52,7 @@
 
 **Confirmation**
 
-10.**As a librarian,**  
+10.**As a librarian,**    
 **I want to** see the purchase history  
 **so that, **i can maintain the account.  
 
@@ -64,8 +64,8 @@
 
 **Confirmation**
 
-12.**As a librarian**,  
-**I want to** see report generation  
+12.**As a librarian**,   
+**I want to** see report generation    
 **so that,** i can have all idea about the library.  
 
 **Confirmation**

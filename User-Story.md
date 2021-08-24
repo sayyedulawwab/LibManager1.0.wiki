@@ -5,7 +5,7 @@
 **Confirmation**
 
 2.**As a user**    
-**I want to** now finally log in with my personal information
+**I want to** now finally log in with my personal information    
 **so that**, i can access my account.
 
 **Confirmation**
@@ -58,7 +58,7 @@
 
 **Confirmation**
 
-11**.As a librarian**  
+11.**As a librarian**  
 **I want to** see all library account  
 **so that,** i can find all information i want.  
 

@@ -4,7 +4,7 @@
 
 **Confirmation**
 
-2.**As a user**
+2.**As a user**    
 **I want to** now finally log in with my personal information
 **so that**, i can access my account.
 
@@ -29,42 +29,42 @@
 **Confirmation**
 
 6.**As a user,**   
-**I want to **search books   
-**so that,**i can find my one.  
+**I want to** search books   
+**so that,** i can find my one.  
 
 **Confirmation**
 
-7.**As a user,**  
+7.**As a user**  
 **I want to** buy books  
-**so that, **i can read the book anytime.  
+**so that,** i can read the book anytime.  
 
 **Confirmation**
 
-8.**As a librarian,**    
+8.**As a librarian**    
 **I want to** delete books  
 **so that,** stock out books will be deleted.   
 
 **Confirmation**
 
-9.**As a librarian,**  
+9.**As a librarian**  
 **I want to** delete library account  
-**so that, **invalid account will be deleted.  
+**so that,** invalid account will be deleted.  
 
 **Confirmation**
 
-10.**As a librarian,**    
+10.**As a librarian**    
 **I want to** see the purchase history  
-**so that, **i can maintain the account.  
+**so that,** i can maintain the account.  
 
 **Confirmation**
 
-11**.As a librarian,**  
+11**.As a librarian**  
 **I want to** see all library account  
 **so that,** i can find all information i want.  
 
 **Confirmation**
 
-12.**As a librarian**,   
+12.**As a librarian**   
 **I want to** see report generation    
 **so that,** i can have all idea about the library.  
 

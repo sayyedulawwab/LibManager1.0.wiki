@@ -14,21 +14,21 @@
 * User will put username and password to login
 * User will be redirected to home page after login
 
-3.**As a user**
+3.**As a user**   
 **I want to** read books     
 **so that,** i can enrich my knowledge.
 
 **Confirmation**   
 * Librarian will put book info like title, author, image etc to add a book and the book will be added
 
-4.**As a librarian**,    
+4.**As a librarian**       
 **I want to** add more books  
 **so that,** library members can read more books   
 
 **Confirmation**    
 * User will be able to read book online
 
-5.**As a librarian,**   
+5.**As a librarian**   
 **I want to** update books   
 **so that,** book info can be changed. 
 
@@ -36,7 +36,7 @@
 * Librarian will go to edit option of the book
 * edit the info of the book
 
-6.**As a user,**   
+6.**As a user**   
 **I want to** search books   
 **so that,** i can find my one.  
 

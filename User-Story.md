@@ -19,22 +19,21 @@
 **so that,** i can enrich my knowledge.
 
 **Confirmation**   
-* Librarian will put book info like title, author, image etc to add a book and the book will be added
+* User will be able to read book online
 
 4.**As a librarian**       
 **I want to** add more books  
 **so that,** library members can read more books   
 
 **Confirmation**    
-* User will be able to read book online
+* Librarian will put book info like title, author, image etc to add a book and the book will be added
 
 5.**As a librarian**   
 **I want to** update books   
 **so that,** book info can be changed. 
 
 **Confirmation**   
-* Librarian will go to edit option of the book
-* edit the info of the book
+* Librarian will go to edit option of the book and edit the info of the book
 
 6.**As a user**   
 **I want to** search books   

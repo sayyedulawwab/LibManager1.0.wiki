@@ -29,11 +29,10 @@ docs
 ├── build
 ├── make.bat
 ├── Makefile
-└── source
-   ├── conf.py
-   ├── index.rst
-   ├── _static
-   └── _templates
+├── conf.py
+├── index.rst
+├── _static
+└── _templates
 ```
 The purpose of each of these files is:
 

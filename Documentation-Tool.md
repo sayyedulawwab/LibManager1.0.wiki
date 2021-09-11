@@ -17,11 +17,7 @@ Lumache
 creates recipes mixing random ingredients.
 ```
 
-It is a good moment to create a Python virtual environment and install the required tools. For that, open a command line terminal, cd into the directory you just created, and run the following commands:
-
-`python -m venv .venv`
-
-`source .venv/bin/activate`
+Open a command line terminal, cd into the project directory, and run the following commands:
 
 `python -m pip install sphinx`
 
@@ -29,7 +25,7 @@ If you executed these instructions correctly, you should have the Sphinx command
 
 `sphinx-build --version`
 
- sphinx-build 4.0.2
+ sphinx-build 4.1.2
 
 If you see a similar output, you are on the right path!
 
@@ -129,6 +125,6 @@ Now to render it with the new content, you can use the sphinx-build command as b
 
 `cd docs`
 
-`make html`
+`.\make.bat html` (For windows)
 
 After running this command, you will see that index.html reflects the new changes!

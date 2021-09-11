@@ -44,15 +44,15 @@ An empty directory (for now) that will hold the rendered documentation.
 
 Convenience scripts to simplify some common Sphinx operations, such as rendering the content.
 
-**source/conf.py**
+**conf.py**
 
 A Python script holding the configuration of the Sphinx project. It contains the project name and release you specified to sphinx-quickstart, as well as some extra configuration keys.
 
-**source/index.rst**
+**index.rst**
 
 The root document of the project, which serves as welcome page and contains the root of the “table of contents tree” (or toctree).
 
-Goto **docs/sources/conf.py** and uncomment the following lines and edit them like below:
+Goto **docs/conf.py** and uncomment the following lines and edit them like below:
 
 ```python
 import os
@@ -73,7 +73,7 @@ Now go to terminal and run the following command:
 
 `sphinx-apidoc -o . ..`
 
-Now go to **docs/source/index.rst** and add `modules` to the file like below
+Now go to **docs/index.rst** and add `modules` to the file like below
 
 ```
 Welcome to project's documentation!

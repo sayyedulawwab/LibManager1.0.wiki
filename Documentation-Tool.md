@@ -12,7 +12,7 @@ open a command line terminal, cd into the project directory, and run the followi
 
 This will present to you a series of questions required to create the basic directory and configuration layout for your project inside the docs folder. To proceed, answer each question as follows:
 
-* >Separate source and build directories (y/n) [n]: Write “y” (without quotes) and press Enter.
+* >Separate source and build directories (y/n) [n]: Write "n" (without quotes) and press Enter.
 
 * >Project name: Write "project" (without quotes) and press Enter.
 

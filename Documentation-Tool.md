@@ -105,7 +105,7 @@ Now at **docs/** run following command:
 ![Screenshot 2021-09-11 232127](https://user-images.githubusercontent.com/38081373/132956117-bc9a7da3-8d4f-4413-b710-a4c0b3c753ae.png)
 ![Screenshot 2021-09-11 232206](https://user-images.githubusercontent.com/38081373/132956123-c08de246-520e-4ab1-8d37-ca6a2b729c55.png)
 ![Screenshot 2021-09-11 232234](https://user-images.githubusercontent.com/38081373/132956126-2e698d2a-5443-416f-b1e8-8957639a684f.png)
-![Screenshot 2021-09-11 232304](https://user-images.githubusercontent.com/38081373/132956128-ec342165-7c3d-4ceb-90bc-74a8ec9089f1.png)
+![Screenshot 2021-09-11 232304](https://user-images.githubusercontent.com/38081373/132986586-339ac20d-e3ed-4d96-b89e-753118596822.png)
 
 ### HTML Documentation:
 ![screencapture-localhost-5500-docs-build-html-index-html-2021-09-11-23_27_54](https://user-images.githubusercontent.com/38081373/132956217-c94901db-328a-4852-a4a8-e91bb0f9b031.png)

@@ -63,12 +63,12 @@ remove, change and add.
 • The application will provide search function on books based on ISBN,
 subject, title or author.     
 **The project's client has determined that this application will provide the following**
-**benefits:**
-• Provide additional flexibility and convenience to the library users.
-• Provide better reliability and security of the library information.
-• Provide a more productive environment for the library staff member.
-• Reduce the cost of the library operations.
-• The availability of information at any time in any place.
+**benefits:**      
+• Provide additional flexibility and convenience to the library users.    
+• Provide better reliability and security of the library information.    
+• Provide a more productive environment for the library staff member.    
+• Reduce the cost of the library operations.    
+• The availability of information at any time in any place.    
 
 ## 1.4 References:
 [1] https://preplibs.wordpress.com/library-management-systems/

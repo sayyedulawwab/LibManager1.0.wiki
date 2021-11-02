@@ -61,7 +61,7 @@ remove, change and add.
 remove, change and add.
 • The application will generate reports for administrative purposes.
 • The application will provide search function on books based on ISBN,
-subject, title or author.
+subject, title or author.     
 **The project's client has determined that this application will provide the following**
 **benefits:**
 • Provide additional flexibility and convenience to the library users.

@@ -53,15 +53,15 @@ The purpose of this software development project is to create a new application
 called: LibManager 1.0TM. The client for this project wishes to enter the PCbased internet environment. The Library Management System will be PC-based
 with internet, allowing library users to search for books, seminars and library staff
 members to manage the book inventory and user database. The application will
-provide the following capabilities:
-• The application will be access via internet on a PC at any place.
+provide the following capabilities:     
+• The application will be access via internet on a PC at any place.    
 • Library staff will be able to manage library user accounts including
-remove, change and add.
+remove, change and add.    
 • Library staff will be able to manage the book inventory database including
-remove, change and add.
-• The application will generate reports for administrative purposes.
+remove, change and add.    
+• The application will generate reports for administrative purposes.    
 • The application will provide search function on books based on ISBN,
-subject, title or author.     
+subject, title or author.         
 **The project's client has determined that this application will provide the following**
 **benefits:**      
 • Provide additional flexibility and convenience to the library users.    

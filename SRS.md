@@ -1,29 +1,29 @@
-# **SOFTWARE REQUIREMENTS SPECIFICATION**   
-# **OF**   
-# **A LIBRARY MANAGEMENT SYSTEM**   
-# **LibManager 1.0TM**   
+### **SOFTWARE REQUIREMENTS SPECIFICATION**   
+### **OF**   
+### **A LIBRARY MANAGEMENT SYSTEM**   
+### **LibManager 1.0TM**   
    
 ### **Table of Contents**
-###  1. Introduction ................................................................................................... 3
+###  1. Introduction ................................................................. 3
 ###  1.1 Purpose……………………………………………………………3
-###  1.2 Intended Audience……………………………………………….. 3
-###  1.3 Scopes……………………………………………………………. 4
-###  1.4 References………………………………………………………...4
-###  2. Overall Description ........................................................................................ 5
-###  2.1 Product Perspective……………………………………………… 5
-###  2.2 Product Functions………………………………………………... 5
-###  2.3 User Characteristics……………………………………………… 8
-###  2.4 Constraints……………………………………………………….. 9
-###  2.5 Assumptions and Dependencies…………………………………. 9
-###  3. System Features………………………………………………………….... 9
-###  4. External Interface Requirements................................................................ 11
-###  4.1 User Interfaces…………………………………………………… 11
-###  4.2 Software Interfaces………………………………………………. 12
-###  4.3 Communications Interfaces……………………………………… 12
-###  5. Other Non-Functional Requirements…………………………………... 13
-###  5.1 Performance Requirements……………………………………….13
-###  5.2 Security Requirements…………………………………………… 13
-###  5.3 Software System Attributes……………………………………… 14
+###  1.2 Intended Audience………………………….. 3
+###  1.3 Scopes…………………………………………………………. 4
+###  1.4 References…………………………………………....4
+###  2. Overall Description .......................................................... 5
+###  2.1 Product Perspective………………………. 5
+###  2.2 Product Functions………………………... 5
+###  2.3 User Characteristics……………………… 8
+###  2.4 Constraints……………………………………………. 9
+###  2.5 Assumptions and Dependencies. 9
+###  3. System Features…………………………….... 9
+###  4. External Interface Requirements............................................... 11
+###  4.1 User Interfaces…………………………………… 11
+###  4.2 Software Interfaces………………………. 12
+###  4.3 Communications Interfaces………… 12
+###  5. Non-Functional Requirement…... 13
+###  5.1 Performance Requirements…………….13
+###  5.2 Security Requirements…………………. 13
+###  5.3 Software System Attributes…………14
 
 ## 1. Introduction:
 The software LibManager 1.0TM is to be developed for automation of a library
@@ -89,15 +89,15 @@ books etc.
 • The LibManager 1.0TM communicates with the library’s central server
 and access all the information about the users.
 ## 2.2 Product Functions:
-The major functions that LibManager 1.0TM performs are described as follows:
-• Language Selection: After the user has logged in, the display provides
+The major functions that LibManager 1.0TM performs are described as follows:    
+**• Language Selection: **After the user has logged in, the display provides
 him with a list of languages from which he can select any one to interact
 with the software throughout that session. After the language selection the
 user is prompted with an option that whether he wants the selected
 language to be fixed for future use so that he is not offered with the
 language selection menu in future. User also has the freedom to switch to
-a different language mentioned in the list in between that session.Page 6 of 14
-• Administrative Interface: Administrative interfaces will assist Library
+a different language mentioned in the list in between that session. 
+**• Administrative Interface:** Administrative interfaces will assist Library
 Staff in building/maintaining collections and controlling access to them.
 Because of the complexity of the data model, Library Staff will need to be
 able to edit multiple records simultaneously and create links between them.
@@ -110,23 +110,27 @@ has been “saved” into the repository two versions of the record exist. The
 interface should clearly indicate the state of the locally edited record
 relative to the version stored in the repository. All editors MUST clearly
 indicate the state of the edited record (new, saved and modified/not yet
-saved).
-• Account Maintenance: The system will display the user account
+saved).    
+
+**• Account Maintenance:** The system will display the user account
 information including user ID, last and first name, and user position,
 privilege. It will use a graphic user interface which allows librarians to
 choose actions including removing, changing and adding user account and
 account information. The various functions that a user can perform with
-his account are as follows:
+his account are as follows:      
+
 **✓ Account Type:** The user will have an account type as like Standard,
 Premium etc. which will determine the user what kind of facility he will
 get and what he can do in the software. The administrator can change
 or add account type.
+
 **✓ Logging:** Within the system, logging will be used to provide a trail of
 transactions that have taken place. This might either be for developer
 debugging purposes, administrative checks on usage, or research on the
-usability of interfaces.Page 7 of 14
+usability of interfaces.
+
 **✓ Book download:** A user can download e-book; the system will show
-all the e-book information and check user including:
+all the e-book information and check user including:     
 o The first and last name of the user
 o The library card number
 o The library card expiring date
@@ -134,27 +138,27 @@ o To check valid user or not
 o Check e-book information
 o The ISBN of the book
 o The title of the book
-o Location (URL)
+o Location (URL)    
 **• Search Book Record:** The system will display a list of books which are
 matching the search criteria sorted by book titles including:
 o The category
 o The ISBN
 o The title
-o The author
+o The author     
 When required by users, the system will display the information about a
 book including:
 o The category
 o The title
 o The ISBN
 o The publisher
-o The brief description of the book.
+o The brief description of the book.        
 **• Data Entry:** The system will allow a user to enter his/her data via a
 keyboard. It will allow the user to enter the library card number and ISBN
 both by typing or scanning. It will allow the user to enter book borrowing,
 recalling data as frequently as required. It will also allow the user to add or
 change information in an account including last name, first name, user ID,
 user position, user privilege. Lastly it will allow the user to delete an entire
-account.
+account.       
 **• Report Generation:** The system will have a report feature that will allow
 the user to generate a report showing the information of a patron. It will
 have a report feature that will allow the user to generate a report showing
@@ -162,7 +166,7 @@ the information of book purchase information in a period including the
 book titles, category, the author, the publisher, the price. It also shall give
 statistic data about the total number of books purchased; the money paid
 by category. It will be generating those reports to the display, a file or a
-printer which is linked to the system.
+printer which is linked to the system.    
 ## 2.3 User Characteristics:
 There are different kind of users that will be interacting with the system. The
 intended user of the software are as follows:

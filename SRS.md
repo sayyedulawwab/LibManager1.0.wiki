@@ -3,7 +3,7 @@
 ### **A LIBRARY MANAGEMENT SYSTEM**   
 ### **LibManager 1.0TM**   
    
-### **Table of Contents**
+# **Table of Contents**
 ###  1. Introduction ................................................................. 3
 ###  1.1 Purpose……………………………………………………………3
 ###  1.2 Intended Audience………………………….. 3
@@ -89,14 +89,15 @@ books etc.
 • The LibManager 1.0TM communicates with the library’s central server
 and access all the information about the users.
 ## 2.2 Product Functions:
-The major functions that LibManager 1.0TM performs are described as follows:    
+The major functions that LibManager 1.0TM performs are described as follows:      
 **• Language Selection: **After the user has logged in, the display provides
 him with a list of languages from which he can select any one to interact
 with the software throughout that session. After the language selection the
 user is prompted with an option that whether he wants the selected
 language to be fixed for future use so that he is not offered with the
 language selection menu in future. User also has the freedom to switch to
-a different language mentioned in the list in between that session. 
+a different language mentioned in the list in between that session.     
+
 **• Administrative Interface:** Administrative interfaces will assist Library
 Staff in building/maintaining collections and controlling access to them.
 Because of the complexity of the data model, Library Staff will need to be

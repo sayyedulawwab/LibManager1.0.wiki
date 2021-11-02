@@ -1,38 +1,31 @@
-SOFTWARE REQUIREMENTS SPECIFICATION
-OF
-A LIBRARY MANAGEMENT SYSTEM
-LibManager 1.0TM
-Presented By,
-United Crewmates
-Name ID Section
-Afifa Ibnat 18511056 B
-Kazi Shahriar 18511073 B
-Mahdi Hasan Labib 18511076 B
-Mayesha Bintha Mizan 18511080 B
-Md. Faiyaz Shahriar 18511081 B
-Mohd. Sayyedul Quddus 18511095 BPage 2 of 14
-Table of Contents
-1. Introduction ................................................................................................... 3
-1.1 Purpose……………………………………………………………3
-1.2 Intended Audience……………………………………………….. 3
-1.3 Scopes……………………………………………………………. 4
-1.4 References………………………………………………………...4
-2. Overall Description ........................................................................................ 5
-2.1 Product Perspective……………………………………………… 5
-2.2 Product Functions………………………………………………... 5
-2.3 User Characteristics……………………………………………… 8
-2.4 Constraints……………………………………………………….. 9
-2.5 Assumptions and Dependencies…………………………………. 9
-3. System Features………………………………………………………….... 9
-4. External Interface Requirements................................................................ 11
-4.1 User Interfaces…………………………………………………… 11
-4.2 Software Interfaces………………………………………………. 12
-4.3 Communications Interfaces……………………………………… 12
-5. Other Non-Functional Requirements…………………………………... 13
-5.1 Performance Requirements……………………………………….13
-5.2 Security Requirements…………………………………………… 13
-5.3 Software System Attributes……………………………………… 14Page 3 of 14
-1. Introduction:
+**SOFTWARE REQUIREMENTS SPECIFICATION  **
+**OF  **
+**A LIBRARY MANAGEMENT SYSTEM   **
+**LibManager 1.0TM   **
+
+**Table of Contents**
+# 1. Introduction ................................................................................................... 3
+# 1.1 Purpose……………………………………………………………3
+# 1.2 Intended Audience……………………………………………….. 3
+# 1.3 Scopes……………………………………………………………. 4
+# 1.4 References………………………………………………………...4
+# 2. Overall Description ........................................................................................ 5
+# 2.1 Product Perspective……………………………………………… 5
+# 2.2 Product Functions………………………………………………... 5
+# 2.3 User Characteristics……………………………………………… 8
+# 2.4 Constraints……………………………………………………….. 9
+# 2.5 Assumptions and Dependencies…………………………………. 9
+# 3. System Features………………………………………………………….... 9
+# 4. External Interface Requirements................................................................ 11
+# 4.1 User Interfaces…………………………………………………… 11
+# 4.2 Software Interfaces………………………………………………. 12
+# 4.3 Communications Interfaces……………………………………… 12
+# 5. Other Non-Functional Requirements…………………………………... 13
+# 5.1 Performance Requirements……………………………………….13
+# 5.2 Security Requirements…………………………………………… 13
+# 5.3 Software System Attributes……………………………………… 14   
+
+**1. Introduction:**
 The software LibManager 1.0TM is to be developed for automation of a library
 management. Normally library managements are conducted in manual ways to
 fulfill all the functionalities of a library. Through LibManager 1.0TM, customers

@@ -1,8 +1,8 @@
-**SOFTWARE REQUIREMENTS SPECIFICATION  **
-**OF  **
-**A LIBRARY MANAGEMENT SYSTEM   **
-**LibManager 1.0TM   **
-
+**SOFTWARE REQUIREMENTS SPECIFICATION**   
+**OF**   
+**A LIBRARY MANAGEMENT SYSTEM**   
+**LibManager 1.0TM**   
+   
 **Table of Contents**
 # 1. Introduction ................................................................................................... 3
 # 1.1 Purpose……………………………………………………………3
@@ -23,15 +23,15 @@
 # 5. Other Non-Functional Requirements…………………………………... 13
 # 5.1 Performance Requirements……………………………………….13
 # 5.2 Security Requirements…………………………………………… 13
-# 5.3 Software System Attributes……………………………………… 14   
+# 5.3 Software System Attributes……………………………………… 14
 
-**1. Introduction:**
+## 1. Introduction:
 The software LibManager 1.0TM is to be developed for automation of a library
 management. Normally library managements are conducted in manual ways to
 fulfill all the functionalities of a library. Through LibManager 1.0TM, customers
 interact with a user-friendly interface that enable them to enter in their library
 account and do all the functions of the library easily in public space.
-1.1 Purpose:
+## 1.1 Purpose:
 This is the Software Requirements Specification (SRS) for the Library
 Management System. The purpose of this document is to convey information
 about the application's requirements, both functional and nonfunctional, to the
@@ -41,14 +41,14 @@ operate.
 (b) A definition of the application's capabilities.
 (c) A specification of the application's functional and nonfunctional
 requirements.
-1.2 Intended Audience:
+## 1.2 Intended Audience:
 The document is intended to serve several groups of audiences:
 • Developers for the purposes of maintenance and new releases of the
 software.
 • Management of the library.
 • Documentation writers.
-• Testers / Clients.Page 4 of 14
-1.3 Scopes:
+• Testers / Clients.
+## 1.3 Scopes:
 The purpose of this software development project is to create a new application
 called: LibManager 1.0TM. The client for this project wishes to enter the PCbased internet environment. The Library Management System will be PC-based
 with internet, allowing library users to search for books, seminars and library staff
@@ -62,19 +62,21 @@ remove, change and add.
 • The application will generate reports for administrative purposes.
 • The application will provide search function on books based on ISBN,
 subject, title or author.
-The project's client has determined that this application will provide the following
-benefits:
+**The project's client has determined that this application will provide the following**
+**benefits:**
 • Provide additional flexibility and convenience to the library users.
 • Provide better reliability and security of the library information.
 • Provide a more productive environment for the library staff member.
 • Reduce the cost of the library operations.
 • The availability of information at any time in any place.
-1.4 References:
+
+### 1.4 References:
 [1] https://preplibs.wordpress.com/library-management-systems/
 [2] https://repository.sustech.edu
-[3] https://academia.edu/library-management-system/Page 5 of 14
-2. Overall Description:
-2.1 Product Perspective:
+[3] https://academia.edu/library-management-system/
+
+# 2. Overall Description:  
+## 2.1 Product Perspective:  
 LibManager 1.0TM is used for Library Manager, Librarian, and Library User.
 The system is self-contained. However, it is possible to exchange data with other
 system through external interface if required.
@@ -86,7 +88,7 @@ just accessing his library account such as search books, read books, buy
 books etc.
 • The LibManager 1.0TM communicates with the library’s central server
 and access all the information about the users.
-2.2 Product Functions:
+## 2.2 Product Functions:
 The major functions that LibManager 1.0TM performs are described as follows:
 • Language Selection: After the user has logged in, the display provides
 him with a list of languages from which he can select any one to interact
@@ -145,7 +147,7 @@ o The category
 o The title
 o The ISBN
 o The publisher
-o The brief description of the book.Page 8 of 14
+o The brief description of the book.
 • Data Entry: The system will allow a user to enter his/her data via a
 keyboard. It will allow the user to enter the library card number and ISBN
 both by typing or scanning. It will allow the user to enter book borrowing,

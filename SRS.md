@@ -88,9 +88,9 @@ just accessing his library account such as search books, read books, buy
 books etc.
 • The LibManager 1.0TM communicates with the library’s central server
 and access all the information about the users.
-## 2.2 Product Functions:
-The major functions that LibManager 1.0TM performs are described as follows:      
-**• Language Selection: **After the user has logged in, the display provides
+## 2.2 Product Functions:   
+The major functions that LibManager 1.0TM performs are described as follows:         
+**• Language Selection: ** After the user has logged in, the display provides
 him with a list of languages from which he can select any one to interact
 with the software throughout that session. After the language selection the
 user is prompted with an option that whether he wants the selected
@@ -132,26 +132,26 @@ usability of interfaces.
 
 **✓ Book download:** A user can download e-book; the system will show
 all the e-book information and check user including:     
-o The first and last name of the user
-o The library card number
-o The library card expiring date
-o To check valid user or not
-o Check e-book information
-o The ISBN of the book
-o The title of the book
-o Location (URL)    
+o The first and last name of the user   
+o The library card number   
+o The library card expiring date   
+o To check valid user or not   
+o Check e-book information   
+o The ISBN of the book   
+o The title of the book   
+o Location (URL)      
 **• Search Book Record:** The system will display a list of books which are
 matching the search criteria sorted by book titles including:
-o The category
-o The ISBN
-o The title
-o The author     
+o The category  
+o The ISBN  
+o The title  
+o The author      
 When required by users, the system will display the information about a
 book including:
-o The category
-o The title
-o The ISBN
-o The publisher
+o The category   
+o The title   
+o The ISBN    
+o The publisher   
 
 o The brief description of the book.        
 **• Data Entry:** The system will allow a user to enter his/her data via a

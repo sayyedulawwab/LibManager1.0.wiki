@@ -152,6 +152,7 @@ o The category
 o The title
 o The ISBN
 o The publisher
+
 o The brief description of the book.        
 **• Data Entry:** The system will allow a user to enter his/her data via a
 keyboard. It will allow the user to enter the library card number and ISBN
@@ -179,7 +180,8 @@ operations. He is responsible for library operations. He has an average
 technical proficiency. He uses the user interface with less input steps.
 • User C: A student or faculty. They tend to find books in their specification
 and download material. They will not have any formal training to use the
-system. They have a lot of exposure to windows type applications.Page 9 of 14
+system. They have a lot of exposure to windows type applications.
+ 
 ## 2.4 Constraints:
 This system is Web based, there will be a need to provide PC Server hardware
 connected to the internet. LibManager 1.0TM System can potentially have more
@@ -191,7 +193,7 @@ for searching book records. User should never be able to break into the system
 and to perform any modification. Reliability is vital to library operation. The
 system should not have any unscheduled down time during library operation
 hours. Any down time in operation hours has significant impact to the operation
-and cause inconvenience to everyone in library.
+and cause inconvenience to everyone in library.     
 ## 2.5 Assumptions and Dependencies:
 The following is a list of assumptions and dependencies that would affect the
 software requirements if they turned out to be false:

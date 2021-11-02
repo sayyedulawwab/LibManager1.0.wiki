@@ -1,29 +1,29 @@
-**SOFTWARE REQUIREMENTS SPECIFICATION**   
-**OF**   
-**A LIBRARY MANAGEMENT SYSTEM**   
-**LibManager 1.0TM**   
+# **SOFTWARE REQUIREMENTS SPECIFICATION**   
+# **OF**   
+# **A LIBRARY MANAGEMENT SYSTEM**   
+# **LibManager 1.0TM**   
    
 ### **Table of Contents**
-### # 1. Introduction ................................................................................................... 3
-### # 1.1 Purpose……………………………………………………………3
-### # 1.2 Intended Audience……………………………………………….. 3
-### # 1.3 Scopes……………………………………………………………. 4
-### # 1.4 References………………………………………………………...4
-### # 2. Overall Description ........................................................................................ 5
-### # 2.1 Product Perspective……………………………………………… 5
-### # 2.2 Product Functions………………………………………………... 5
-### # 2.3 User Characteristics……………………………………………… 8
-### # 2.4 Constraints……………………………………………………….. 9
-### # 2.5 Assumptions and Dependencies…………………………………. 9
-### # 3. System Features………………………………………………………….... 9
-### # 4. External Interface Requirements................................................................ 11
-### # 4.1 User Interfaces…………………………………………………… 11
-### # 4.2 Software Interfaces………………………………………………. 12
-### # 4.3 Communications Interfaces……………………………………… 12
-### # 5. Other Non-Functional Requirements…………………………………... 13
-### # 5.1 Performance Requirements……………………………………….13
-### # 5.2 Security Requirements…………………………………………… 13
-### # 5.3 Software System Attributes……………………………………… 14
+###  1. Introduction ................................................................................................... 3
+###  1.1 Purpose……………………………………………………………3
+###  1.2 Intended Audience……………………………………………….. 3
+###  1.3 Scopes……………………………………………………………. 4
+###  1.4 References………………………………………………………...4
+###  2. Overall Description ........................................................................................ 5
+###  2.1 Product Perspective……………………………………………… 5
+###  2.2 Product Functions………………………………………………... 5
+###  2.3 User Characteristics……………………………………………… 8
+###  2.4 Constraints……………………………………………………….. 9
+###  2.5 Assumptions and Dependencies…………………………………. 9
+###  3. System Features………………………………………………………….... 9
+###  4. External Interface Requirements................................................................ 11
+###  4.1 User Interfaces…………………………………………………… 11
+###  4.2 Software Interfaces………………………………………………. 12
+###  4.3 Communications Interfaces……………………………………… 12
+###  5. Other Non-Functional Requirements…………………………………... 13
+###  5.1 Performance Requirements……………………………………….13
+###  5.2 Security Requirements…………………………………………… 13
+###  5.3 Software System Attributes……………………………………… 14
 
 ## 1. Introduction:
 The software LibManager 1.0TM is to be developed for automation of a library
@@ -70,7 +70,7 @@ subject, title or author.
 • Reduce the cost of the library operations.
 • The availability of information at any time in any place.
 
-### 1.4 References:
+## 1.4 References:
 [1] https://preplibs.wordpress.com/library-management-systems/
 [2] https://repository.sustech.edu
 [3] https://academia.edu/library-management-system/
@@ -117,15 +117,15 @@ privilege. It will use a graphic user interface which allows librarians to
 choose actions including removing, changing and adding user account and
 account information. The various functions that a user can perform with
 his account are as follows:
-✓ Account Type: The user will have an account type as like Standard,
+**✓ Account Type:** The user will have an account type as like Standard,
 Premium etc. which will determine the user what kind of facility he will
 get and what he can do in the software. The administrator can change
 or add account type.
-✓ Logging: Within the system, logging will be used to provide a trail of
+**✓ Logging:** Within the system, logging will be used to provide a trail of
 transactions that have taken place. This might either be for developer
 debugging purposes, administrative checks on usage, or research on the
 usability of interfaces.Page 7 of 14
-✓ Book download: A user can download e-book; the system will show
+**✓ Book download:** A user can download e-book; the system will show
 all the e-book information and check user including:
 o The first and last name of the user
 o The library card number
@@ -135,7 +135,7 @@ o Check e-book information
 o The ISBN of the book
 o The title of the book
 o Location (URL)
-• Search Book Record: The system will display a list of books which are
+**• Search Book Record:** The system will display a list of books which are
 matching the search criteria sorted by book titles including:
 o The category
 o The ISBN
@@ -148,14 +148,14 @@ o The title
 o The ISBN
 o The publisher
 o The brief description of the book.
-• Data Entry: The system will allow a user to enter his/her data via a
+**• Data Entry:** The system will allow a user to enter his/her data via a
 keyboard. It will allow the user to enter the library card number and ISBN
 both by typing or scanning. It will allow the user to enter book borrowing,
 recalling data as frequently as required. It will also allow the user to add or
 change information in an account including last name, first name, user ID,
 user position, user privilege. Lastly it will allow the user to delete an entire
 account.
-• Report Generation: The system will have a report feature that will allow
+**• Report Generation:** The system will have a report feature that will allow
 the user to generate a report showing the information of a patron. It will
 have a report feature that will allow the user to generate a report showing
 the information of book purchase information in a period including the
@@ -163,7 +163,7 @@ book titles, category, the author, the publisher, the price. It also shall give
 statistic data about the total number of books purchased; the money paid
 by category. It will be generating those reports to the display, a file or a
 printer which is linked to the system.
-2.3 User Characteristics:
+## 2.3 User Characteristics:
 There are different kind of users that will be interacting with the system. The
 intended user of the software are as follows:
 • User A: A Library Manager. This user has good understanding to library
@@ -175,7 +175,7 @@ technical proficiency. He uses the user interface with less input steps.
 • User C: A student or faculty. They tend to find books in their specification
 and download material. They will not have any formal training to use the
 system. They have a lot of exposure to windows type applications.Page 9 of 14
-2.4 Constraints:
+## 2.4 Constraints:
 This system is Web based, there will be a need to provide PC Server hardware
 connected to the internet. LibManager 1.0TM System can potentially have more
 than hundreds of users. It is unrealistic to provide training for everyone.
@@ -187,7 +187,7 @@ and to perform any modification. Reliability is vital to library operation. The
 system should not have any unscheduled down time during library operation
 hours. Any down time in operation hours has significant impact to the operation
 and cause inconvenience to everyone in library.
-2.5 Assumptions and Dependencies:
+## 2.5 Assumptions and Dependencies:
 The following is a list of assumptions and dependencies that would affect the
 software requirements if they turned out to be false:
 • Users have basic understanding to PC and Windows and internet.
@@ -195,28 +195,28 @@ software requirements if they turned out to be false:
 the existing system into the LibManager 1.0TM.
 It is furthermore assumed that the scope of the package will increase considerably
 in the future.
-3. System Features:
-(i) Managing Account Remotely:
+# 3. System Features:
+**(i) Managing Account Remotely:**
 The system is designed to provide a user-friendly interface in which a user can
 manage their accounts. As this is web-based system so anyone can manage their
-account remotely.Page 10 of 14
-(ii) Searching Books:
+account remotely.
+**(ii) Searching Books:**
 The system is designed to facilitate the user with the feature of searching books.
 User can easily search books byo The category
 o The ISBN
 o The title
 o The author
-(iii) Purchasing Books:
+**(iii) Purchasing Books:**
 This feature enables the chance to purchase books from the library without any
 aid of human librarian. User can easily order books remotely and get home
 delivery within time. This is so much time convenient and easy.
-(iv) Updating Info:
+**(iv) Updating Info:**
 The system is designed to allow the user to add or change information in an
 account including last name, first name, user ID, user position, user privilege. It
 will also allow the user to delete an entire account. Moreover, librarian can add
 or update information about books such as entry a new book or updating the price
 of the book or updating the description of the book.
-(v) Download Books:
+**(v) Download Books:**
 This feature allows a user to download e-book; the system will show all the
 e-book information and check user including:
 o The first and last name of the user
@@ -227,13 +227,13 @@ o Check e-book information
 o The ISBN of the book
 o The title of the book
 o Location (URL)Page 11 of 14
-(vi) Report Generation:
+**(vi) Report Generation:**
 Report Generation feature allows the user to generate a report showing the
 information of book purchase information in a period including the book titles,
 category, the author, the publisher, the price. This feature also gives statistic data
 about the total number of books purchased; the money paid by category.
-4. External Interface Requirements:
-4.1 User Interface Requirements:
+# 4. External Interface Requirements:
+## 4.1 User Interface Requirements:
 The interface provided to the user should be a very user-friendly one and it should
 provide an optional interactive help for each of the service listed. The interface
 provided is a menu driven one and the following screens will be provided:
@@ -248,8 +248,8 @@ system, shut down system, block system.
 contains all the options along with their brief description to enable the user
 to understand their functioning and select the proper option.
 • A screen will be provided for the user to perform various purchases by his
-account.Page 12 of 14
-4.2 Software Interface Requirements:
+account.
+## 4.2 Software Interface Requirements:
 To perform various functions, this software needs to interact with various other
 software. So, there are certain software interface requirements that need to be
 fulfilled which are listed as follows:
@@ -260,15 +260,15 @@ CMS version 3.0.
 • Yamaha codecs 367/98 for active speakers.
 • The database used to keep record of user accounts shall be
 Oracleversion7.0.
-4.3 Communication Interface Requirements:
+## 4.3 Communication Interface Requirements:
 The machine needs to communicate with the main branch for each session for
 various functions such as login verification, account access etc. so the following
 are the various communication interface requirements that are needed to be
 fulfilled in order to run the software successfully:
 • The communication protocol used shall be TCP/IP.
 • Protocol used for data transfer shall be File Transfer Protocol (FTP).Page 13 of 14
-5.Other Nonfunctional Requirements:
-5.1 Performance Requirements:
+# 5.Other Nonfunctional Requirements:
+## 5.1 Performance Requirements:
 The following list provides a summary of the performance requirements for the
 software:
 • The system shall provide customers approximately 24-hour service.
@@ -284,7 +284,7 @@ used when judging the quality of the software:
 • Consistency – All code will be consistent with respect to the style. (This is
 implied when adhering to the standard).
 • Test cases – All functionality will be thoroughly tested.
-5.2 Security Requirements:
+## 5.2 Security Requirements:
 The system should have the below mentioned securities:
 • The account management system shall only be used by managers or users
 with defined privileges.
@@ -294,7 +294,7 @@ librarian account.
 with defined privileges.
 • Database update data shall be committed to the database only after the
 managers have approved.Page 14 of 14
-5.3 Software System Attributes:
+## 5.3 Software System Attributes:
 • Reliability:
 ✓ The system shall be recovered within 10 minutes if it is down.
 ✓ The system shall be recovered without intervention at user terminal if it

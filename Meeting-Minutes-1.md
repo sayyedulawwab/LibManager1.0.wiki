@@ -1,6 +1,6 @@
 **Date/Location:** 21-Aug-2021, Zoom
 
-**Attendees:** Mayesha Bintha Mizan (MM), Afifa Ibnat (AI), MD. Faiyaz Shahriar (FS), Mohd. Sayyedul Quddus Bappy (SB), Mahdi Hasan Labib (ML), Kazi Shariar Ifty (SI)
+**Attendees:** Mayesha Bintha Mizan (MM), Afifa Ibnat (AI), MD. Faiyaz Shahriar (FS), Muhammad Sayyedul Awwab (SA), Mahdi Hasan Labib (ML), Kazi Shariar Ifty (SI)
 
 **Start Time:** 11.00pm
 
@@ -18,7 +18,7 @@ Actions
 
 |Action | Allocated team member(s) | deadline |
 |--------|------|------|
-| Research Coding Standards |      MM,FS,SB    | 27/08/2021|
+| Research Coding Standards |      MM,FS,SA    | 27/08/2021|
 | Research Documentation Tools |    AI,ML,SI    |27/08/2021| 
 
 ***

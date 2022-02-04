@@ -2,7 +2,7 @@ Mayesha Bintha Mizan (MM) - 18511080
 
 MD. Faiyaz Shahriar (FS) -18511081
 
-Mohd. Sayyedul Quddus Bappy (SB) - 18511095
+Muhammad Sayyedul Awwab (SA) - 18511095
 
 Afifa Ibnat (AI) - 18511056
 
